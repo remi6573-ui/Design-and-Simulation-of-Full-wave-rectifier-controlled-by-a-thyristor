@@ -1,5 +1,3 @@
-@@ -1 +1,70 @@
-# 4.-Design-and-Simulation-of-Full-wave-rectifier-controlled-by-a-thyristor
 # 4.-Design-and-Simulation-of-Full-wave-rectifier-controlled-by-a-thyristor
 ## AIM
 To design, simulate and analyse a full wave rectifier controlled by thyristors using MATLAB Simulink.
@@ -68,5 +66,11 @@ After analysing the simulated output,
 (iv)Write your inference.
 
 ## Simulation
+<img width="441" height="259" alt="Screenshot 2025-09-13 183941" src="https://github.com/user-attachments/assets/1dd444e2-3519-4b1c-a5a8-fa47ed865144" />
+
 ## Output
+
+<img width="775" height="404" alt="Screenshot 2025-09-13 184146" src="https://github.com/user-attachments/assets/c508e2cc-77e9-44ca-9470-ce7069b8e693" />
+
 ## Result
+To design, simulate and analyse a full wave rectifier controlled by thyristors using MATLAB Simulink.
